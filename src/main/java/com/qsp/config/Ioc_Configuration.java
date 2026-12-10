@@ -10,7 +10,7 @@ import org.springframework.context.annotation.Configuration;
 @ComponentScan(basePackages = "com.qsp")
 public class Ioc_Configuration {
 
-	@Bean
+	@Bean("randaom")
 	public Random createRandom() {
 		System.out.println("Random object created");
 		return new Random();
