@@ -10,5 +10,8 @@ public class Demo_Main {
 		
 		Employee em = context.getBean(Employee.class);
 		System.out.println(em);
+		
+		Trainner tr = context.getBean(Trainner.class);
+		System.out.println(tr);
 	}
 }
