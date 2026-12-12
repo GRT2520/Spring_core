@@ -12,7 +12,7 @@ import org.springframework.context.annotation.Lazy;
 public class Ioc_Configuration {
 
 	@Bean("randaom")
-	@Lazy
+//	@Lazy
 	public Random createRandom() {
 		System.out.println("Random object created");
 		return new Random();

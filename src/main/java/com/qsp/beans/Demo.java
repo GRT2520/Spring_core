@@ -1,10 +1,10 @@
 package com.qsp.beans;
 
-import org.springframework.context.annotation.Lazy;
+//import org.springframework.context.annotation.Lazy;
 import org.springframework.stereotype.Component;
 
 @Component("d1")
-@Lazy
+//@Lazy
 public class Demo {
 	{
 		System.out.println("Demo object created");
