@@ -1,7 +1,8 @@
 package com.qsp.valueInject;
 
 import org.springframework.beans.factory.annotation.Value;
-
+import org.springframework.stereotype.Component;
+@Component
 public class Demo_Value {
 
 	@Value("1")
