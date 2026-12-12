@@ -13,5 +13,10 @@ public class Demo_Main {
 		
 		Trainner tr = context.getBean(Trainner.class);
 		System.out.println(tr);
+		
+		Student st = context.getBean(Student.class);
+		System.out.println(st);
+		
+		context.close();
 	}
 }
