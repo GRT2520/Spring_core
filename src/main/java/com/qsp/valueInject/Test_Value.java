@@ -4,7 +4,7 @@ import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Component;
 
 @Component
-public class Test_Value {
+public class Test_Value { //constructor field injection
 	int id ;
 	String name;
 	String address;
