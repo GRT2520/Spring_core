@@ -2,7 +2,7 @@ package com.qsp.Dependency_Injection_Interface;
 
 import org.springframework.stereotype.Component;
 
-@Component
+@Component("electric")
 public class Electric_Engine implements Engine {
     
 	@Override
